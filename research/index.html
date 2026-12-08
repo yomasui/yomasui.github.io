@@ -10,7 +10,14 @@
 <link href="https://yomasui.jp/research/" rel="canonical"/>
 <link href="/assets/site.css?v=research-note-1" rel="stylesheet"/>
 <script defer="" src="/assets/pages.js"></script>
-<link href="https://yomasui.jp/research/" hreflang="ja" rel="alternate"/><link href="https://yomasui.jp/en/research/" hreflang="en" rel="alternate"/><link href="https://yomasui.jp/research/" hreflang="x-default" rel="alternate"/></head>
+<link href="https://yomasui.jp/research/" hreflang="ja" rel="alternate"/><link href="https://yomasui.jp/en/research/" hreflang="en" rel="alternate"/><link href="https://yomasui.jp/research/" hreflang="x-default" rel="alternate"/><style>
+.research-card[id] { scroll-margin-top: 190px; }
+.research-card:target { outline: 2px solid var(--blue); outline-offset: -2px; }
+@media (max-width: 620px) {
+  .research-card[id] { scroll-margin-top: 220px; }
+}
+</style>
+</head>
 <body>
 <a class="skip-link" href="#main">本文へ移動</a>
 <header class="site-header">
@@ -42,7 +49,7 @@
 </div>
 </div>
 <div class="research-grid">
-<article class="research-card">
+<article class="research-card" id="tax-law-policy">
 <span class="research-number">01</span>
 <h3><span>租税法と租税政策</span></h3>
 <p style="margin-block-end: 1lh;">公共財の財源調達のあり方を、租税という素材を中心にして、法律家の視点から検討します。</p>
@@ -50,7 +57,7 @@
 <p class="research-note" style="margin-block-end: 1lh;">＊初めて租税法に接する方へ。『<a href="https://www.u-tokyo.ac.jp/biblioplaza/ja/B_00006.html">租税法入門 第3版</a>』Chapter 1の一部を紹介。</p>
 <p><a href="https://yomasui.jp/publications/by-topic/#group-a">租税法と租税政策の著作・論文</a></p>
 </article>
-<article class="research-card">
+<article class="research-card" id="international-tax-business">
 <span class="research-number">02</span>
 <h3><span>国際課税と企業</span></h3>
 <p style="margin-block-end: 1lh;">多国籍企業、租税条約、租税競争など、グローバル化が税制にもたらす課題を扱います。</p>
@@ -58,7 +65,7 @@
 <p class="research-note" style="margin-block-end: 1lh;">＊初めて国際租税法に接する方へ。『<a href="https://www.utp.or.jp/book/b10171857.html">国際租税法 第5版</a>』第1章の問題意識を紹介。</p>
 <p><a href="https://yomasui.jp/publications/by-topic/#group-b">国際課税と企業の著作・論文</a></p>
 </article>
-<article class="research-card">
+<article class="research-card" id="tax-compliance-enforcement">
 <span class="research-number">03</span>
 <h3><span>納税行動と執行</span></h3>
 <p style="margin-block-end: 1lh;">人々が税を納める理由と、納税行動を支える法制度・税務執行のあり方を探ります。</p>
